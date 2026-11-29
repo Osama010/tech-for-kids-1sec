@@ -155,7 +155,7 @@ function episodesHTML() {
         <img src="${l.photo}" alt="${esc(l.photoAlt)}">
         <div class="epbody">
           <p class="eptitle">الدرس ${l.num} | ${esc(l.title)}</p>
-          <a class="btn red small" href="${l.video}" target="_blank" rel="noopener">اتفرج على الحلقة</a>
+          ${l.video ? `<a class="btn red small" href="${l.video}" target="_blank" rel="noopener">اتفرج على الحلقة</a>` : `<span class="soon">الحلقة قريبًا</span>`}
         </div>
       </div>`).join("")}
     </div>
@@ -262,7 +262,7 @@ function renderLesson(slug) {
       <div class="group-label">الحلقة</div>
       <img class="watch-photo" src="${l.photo}" alt="${esc(l.photoAlt)}">
       <div class="stack">
-        <a class="btn" href="${l.video}" target="_blank" rel="noopener">اتفرج على الحلقة على يوتيوب</a>
+        ${l.video ? `<a class="btn" href="${l.video}" target="_blank" rel="noopener">اتفرج على الحلقة على يوتيوب</a>` : ""}
         ${subCTA()}
       </div>
     </div>

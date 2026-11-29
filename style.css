@@ -581,3 +581,5 @@ body::after { background: #ec4899; bottom: -140px; inset-inline-end: -120px; ani
 .q.ex-wrong { border-color: rgba(239, 68, 68, 0.55); }
 .visits { text-align: center; margin-top: 14px; color: #9ca3af; font-size: 13px; }
 .visits img { vertical-align: middle; margin-inline-start: 6px; }
+
+.soon{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.12);font-size:13px;font-weight:700;}
