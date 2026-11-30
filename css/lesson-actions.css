@@ -33,3 +33,5 @@
 :root[data-theme="dark"] .tile{box-shadow:none}
 :root[data-theme="dark"] .sumpage{filter:brightness(.82) contrast(1.05);border-color:#334155}
 
+.sumstatus{font-size:14px;color:var(--muted);text-align:center;padding:14px 0}
+.sumretry{border:0;background:var(--primary);color:var(--btnfg);font:inherit;font-weight:700;padding:4px 12px;border-radius:999px;cursor:pointer}
