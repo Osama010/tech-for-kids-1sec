@@ -1,0 +1,86 @@
+/* About / contact */
+.contact { display: flex; flex-direction: column; gap: 10px; }
+.btn.green { background: linear-gradient(135deg, #16a34a, #22c55e); color: #fff; }
+.contact-text {
+  display: block;
+  text-align: center;
+  padding: 12px 16px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(22,163,74, 0.6);
+  background: rgba(22,163,74, 0.12);
+  color: var(--greentxt);
+  font-weight: 800;
+  font-size: 15px;
+}
+.about { display: flex; gap: 16px; align-items: center; }
+.about-photo {
+  width: 96px; height: 96px; border-radius: 50%;
+  object-fit: cover; flex-shrink: 0;
+  border: 3px solid rgba(var(--pr), 0.7);
+  box-shadow: 0 6px 20px rgba(var(--pr), 0.35);
+}
+@media (max-width: 480px) { .about { flex-direction: column; text-align: center; } }
+.skills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.skill {
+  padding: 5px 14px; border-radius: 999px; font-size: 13px; font-weight: 700;
+  background: rgba(var(--pr), 0.15); border: 1px solid rgba(var(--pr), 0.5);
+  color: var(--primary-dark);
+}
+.aboutfull {
+  margin-top: 10px; padding: 14px 16px;
+  background: var(--card); border: 1px solid var(--card-border);
+  border-radius: 14px; font-size: 14px; line-height: 2;
+}
+.aboutfull p { margin: 0 0 10px; }
+.aboutfull p:last-child { margin-bottom: 0; }
+.aboutfull a { color: var(--primary-dark); font-weight: 700; }
+.progcard {
+  background: var(--card); border: 1px solid var(--card-border);
+  border-radius: 18px; padding: 16px; margin-bottom: 18px;
+}
+.progrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.points-chip { background: rgba(var(--am), 0.15); border: 1px solid rgba(var(--am), 0.5); color: var(--amber); }
+.level-chip { background: rgba(var(--pr), 0.15); border: 1px solid rgba(var(--pr), 0.5); color: var(--primary-dark); }
+.done-chip { background: rgba(22,163,74, 0.12); border: 1px solid rgba(22,163,74, 0.45); color: var(--greentxt); }
+.pbar.big { height: 10px; }
+.badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.badge {
+  padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 800;
+  background: linear-gradient(135deg, rgba(var(--am), 0.25), rgba(var(--am), 0.2));
+  border: 1px solid rgba(var(--am), 0.55); color: var(--amber);
+}
+.donemark { color: var(--greentxt); font-size: 13px; font-weight: 800; }
+.best { color: var(--muted); font-size: 12.5px; }
+.sharebox { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.qr { width: 128px; height: 128px; border-radius: 12px; background: #fff; padding: 6px; }
+.shareside { flex: 1; min-width: 200px; display: flex; flex-direction: column; gap: 10px; }
+.shareside p { margin: 0; font-size: 14.5px; line-height: 1.8; }
+.episodes { display: flex; flex-direction: column; gap: 12px; }
+.epcard {
+  display: flex; gap: 12px; align-items: center;
+  background: var(--card); border: 1px solid var(--card-border); border-radius: 16px; padding: 10px;
+}
+.epcard img { width: 96px; height: 72px; object-fit: cover; border-radius: 10px; }
+.epbody { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.eptitle { margin: 0; font-weight: 800; font-size: 15px; }
+.exambar {
+  position: sticky; top: 10px; z-index: 50;
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  background: var(--card); border: 1px solid var(--card-border);
+  border-radius: 14px; padding: 10px 14px; margin-bottom: 14px;
+}
+.chip.timer {
+  font-size: 16px; font-weight: 800;
+  background: rgba(var(--pr), 0.12); border: 1px solid rgba(var(--pr), 0.5); color: var(--primary-dark);
+  padding: 6px 16px; border-radius: 999px;
+}
+.chip.timer.low { background: rgba(220,38,38, 0.18); border-color: rgba(220,38,38, 0.6); color: var(--red); animation: pulse 1s infinite; }
+@keyframes pulse { 50% { opacity: 0.6; } }
+.opt.picked { border-color: var(--primary-dark); background: rgba(var(--pr), 0.18); color: var(--primary-dark); }
+.q.ex-right { border-color: rgba(22,163,74, 0.55); }
+.q.ex-wrong { border-color: rgba(220,38,38, 0.55); }
+.visits { text-align: center; margin-top: 14px; color: var(--muted); font-size: 13px; }
+.visits img { vertical-align: middle; margin-inline-start: 6px; }
+
+.soon{display:inline-block;padding:6px 14px;border-radius:999px;background:var(--soft);font-size:13px;font-weight:700;}
+

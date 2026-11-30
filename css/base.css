@@ -1,0 +1,80 @@
+
+body {
+  font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* animated background blobs */
+body::before, body::after {
+  content: "";
+  position: fixed;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.22;
+  z-index: -1;
+  animation: floaty 14s ease-in-out infinite alternate;
+}
+body::before { background: var(--blob1); top: -120px; inset-inline-start: -120px; }
+body::after { background: var(--blob2); bottom: -140px; inset-inline-end: -120px; animation-delay: -7s; }
+
+@keyframes floaty {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(40px, 50px) scale(1.15); }
+}
+
+#app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 22px 16px 56px;
+}
+
+/* Header */
+.hdr { margin-bottom: 22px; animation: rise .5s ease both; }
+.hdr h1 {
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.5;
+  margin-bottom: 6px;
+  color: var(--text);
+}
+.hdr .fact { font-size: 13.5px; color: var(--muted); margin-bottom: 10px; }
+.hdr .intro { font-size: 15px; color: var(--muted); }
+
+@keyframes rise {
+  from { transform: translateY(14px); }
+  to { transform: none; }
+}
+
+/* Sections */
+.group { margin-top: 28px; animation: rise .5s ease both; }
+.group-label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.group h2 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+/* Subscribe callout */
+.sub {
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+  background: linear-gradient(135deg, rgba(var(--am), 0.16), rgba(var(--am), 0.14));
+  border: 1.5px solid rgba(var(--am), 0.55);
+}
+.sub p { font-weight: 700; font-size: 15px; }
+

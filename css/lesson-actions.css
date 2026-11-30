@@ -1,0 +1,35 @@
+.pdfbtn{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff!important;margin-bottom:8px;box-shadow:0 6px 16px rgba(37,99,235,.28)}
+
+.readbtn{background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff!important;margin-bottom:8px;box-shadow:0 6px 16px rgba(20,184,166,.28)}
+.sumview{width:100%;margin:0 0 10px;display:flex;flex-direction:column;gap:10px}
+.sumview[hidden]{display:none}
+.sumpage{width:100%;height:auto;display:block;border:1px solid #cbd5e1;border-radius:10px;background:#fff}
+.sumerr{font-size:14px;color:#b91c1c}
+
+.actbar{display:flex;flex-direction:column;gap:8px;margin:0 0 10px}
+.quizbtn{background:linear-gradient(135deg,#f59e0b,#d97706);color:#fff!important;box-shadow:0 6px 16px rgba(217,119,6,.28)}
+.actb.on,.quizbtn.on{outline:3px solid #0f766e}
+.panel[hidden]{display:none}
+
+
+.actbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%;margin:0 0 12px}
+.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:84px;padding:10px 6px;border:0;border-radius:16px;font:inherit;font-weight:700;font-size:14px;line-height:1.35;text-align:center;cursor:pointer;color:#134e4a;box-shadow:0 3px 10px rgba(15,118,110,.12);transition:transform .12s}
+.tile:active{transform:scale(.97)}
+.tile svg{flex:none}
+.tq{background:linear-gradient(135deg,#fde68a,#fbbf24);color:#78350f}
+.t1{background:#ccfbf1}.t2{background:#dbeafe;color:#1e3a8a}.t3{background:#fce7f3;color:#831843}.t4{background:#ede9fe;color:#4c1d95}
+.tile.on{outline:3px solid #0f766e;outline-offset:1px}
+.tile{text-decoration:none}
+
+.subtop{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px!important;margin:10px 0!important;background:#fff7ed;border:1px solid #fed7aa;border-radius:14px}
+.subtop span{font-weight:700;font-size:13.5px;line-height:1.4;color:#7c2d12}
+.subtop .btn{flex:none;margin:0;padding:8px 16px}
+:root[data-theme="dark"] .subtop{background:rgba(251,146,60,.12);border-color:rgba(251,146,60,.35)}
+:root[data-theme="dark"] .subtop span{color:#fed7aa}
+:root[data-theme="dark"] .tq{background:linear-gradient(135deg,#78350f,#b45309);color:#fef3c7}
+:root[data-theme="dark"] .t1{background:#134e4a;color:#ccfbf1}
+:root[data-theme="dark"] .t2{background:#1e3a8a;color:#dbeafe}
+:root[data-theme="dark"] .t3{background:#831843;color:#fce7f3}
+:root[data-theme="dark"] .tile{box-shadow:none}
+:root[data-theme="dark"] .sumpage{filter:brightness(.82) contrast(1.05);border-color:#334155}
+
