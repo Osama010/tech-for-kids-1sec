@@ -6,8 +6,8 @@ export default {
   slug: "4",
   title: "حقوق الملكية الفكرية",
   unit: "الوحدة الثانية: القوانين والحقوق في مجتمع المعلومات",
-  video: "https://www.youtube.com/watch?v=WGxeOV6rTcE",
-  photo: "photos/lesson4.jpg",
+  video: "https://www.youtube.com/watch?v=bNwzSkEWnf0",
+  photo: "photos/bNwzSkEWnf0.jpg",
   photoAlt: "حلقة الدرس الرابع: حقوق الملكية الفكرية",
   points: [
     "حقوق الملكية الفكرية: حقوق تحمي نتاج الإبداع الفكري البشري في المجالات الأدبية والفنية والعلمية والتجارية.",

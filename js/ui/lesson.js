@@ -1,6 +1,6 @@
 // صفحة الدرس التفاعلي وصفحات أجزائه
 import { SUBSCRIBE } from "../../data/config.js";
-import { LESSONS } from "../../data/lessons.js";
+import { LESSONS, loadLesson } from "../../data/lessons.js";
 import { app, esc } from "../core/dom.js";
 import { loadProg } from "../domain/progress.js";
 import { closing } from "./components.js";
@@ -12,14 +12,18 @@ import { initQuiz } from "./quiz.js";
 import { initSolved } from "./solved.js";
 import { videoEmbed } from "./video.js";
 
-export function renderLesson(slug, part) {
+export async function renderLesson(slug, part) {
   const i = LESSONS.findIndex((l) => l.slug === slug);
   if (i < 0) return renderHome();
   try { localStorage.setItem("tfk-last", slug); } catch (e) {}
-  const l = LESSONS[i];
   const prev = LESSONS[i - 1];
   const next = LESSONS[i + 1];
-  if (l.soon) return renderSoon(l, prev, next);
+  if (LESSONS[i].soon) return renderSoon(LESSONS[i], prev, next);
+  const h0 = location.hash;
+  app.innerHTML = `<p class="progress" style="padding:60px 20px;text-align:center">جاري تحميل الدرس...</p>`;
+  const l = await loadLesson(slug);
+  if (location.hash !== h0) return;
+  if (!l || !l.quiz) return renderHome();
 
   app.innerHTML = `
     <div class="topnav"><a class="btn ghost small" href="#/">كل الدروس</a></div>

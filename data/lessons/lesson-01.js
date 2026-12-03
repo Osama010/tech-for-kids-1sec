@@ -6,8 +6,8 @@ export default {
   slug: "1",
   title: "المعلومات والوسائط",
   unit: "الوحدة الأولى: ما هي المعلومات؟",
-  video: "https://www.youtube.com/watch?v=d4_9xYTf8pw",
-  photo: "photos/d4_9xYTf8pw.jpg",
+  video: "https://www.youtube.com/watch?v=PNkqWebcxgQ",
+  photo: "photos/PNkqWebcxgQ.jpg",
   photoAlt: "حلقة الدرس الأول: المعلومات والوسائط",
   points: [
     "البيانات: حقائق بتتمثَّل بالأرقام أو الحروف أو الرموز.",

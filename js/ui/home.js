@@ -4,7 +4,7 @@ import { LESSONS } from "../../data/lessons.js";
 import { app, esc, normalizeAr } from "../core/dom.js";
 import { doneCount, lessonBySlug, levelOf, loadProg, nextLevel } from "../domain/progress.js";
 import { lessonPct, touchStreak } from "../domain/streak.js";
-import { closing, initShare, shareHTML, subCTA } from "./components.js";
+import { closing, initShare, notebooksHTML, shareHTML, subCTA } from "./components.js";
 
 /* ---------- Home ---------- */
 let homeFilter = "all";
@@ -64,6 +64,7 @@ export function renderHome() {
       <button type="button" data-f="done">خلصتها</button>
     </div>
     <div id="lunits"></div>
+    ${notebooksHTML()}
     <div class="group sub2">${subCTA()}
       <a class="btn blue" href="${PLAYLIST}" target="_blank" rel="noopener" style="margin-top:10px;">قائمة تشغيل كل الدروس</a>
     </div>
@@ -127,6 +128,10 @@ export function renderHome() {
   document.querySelectorAll("#ltabs button").forEach((b) => { b.onclick = () => { homeFilter = b.dataset.f; draw(); }; });
   draw();
   initShare();
+  [["nb-sum-btn","nb-sum-panel"],["nb-bank-btn","nb-bank-panel"]].forEach(([b,p]) => {
+    const bb = document.getElementById(b), pp = document.getElementById(p);
+    if (bb && pp) bb.onclick = () => { pp.hidden = !pp.hidden; };
+  });
   const amb = document.getElementById("aboutmore-btn");
   if (amb) amb.onclick = () => {
     const f = document.getElementById("aboutfull");

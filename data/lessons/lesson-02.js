@@ -6,8 +6,8 @@ export default {
   slug: "2",
   title: "أخلاقيات المعلومات",
   unit: "الوحدة الأولى: ما هي المعلومات؟",
-  video: "https://www.youtube.com/watch?v=cfuAmRsbT0w",
-  photo: "photos/cfuAmRsbT0w.jpg",
+  video: "https://www.youtube.com/watch?v=DmxR2YLkS_U",
+  photo: "photos/DmxR2YLkS_U.jpg",
   photoAlt: "حلقة الدرس التاني: أخلاقيات المعلومات",
   points: [
     "أخلاقيات المعلومات: مفاهيم وتوجهات أساسية علشان نعمل أنشطة مناسبة في مجتمع المعلومات، سواء في قوانين أو لأ.",

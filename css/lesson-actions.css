@@ -35,3 +35,6 @@
 
 .sumstatus{font-size:14px;color:var(--muted);text-align:center;padding:14px 0}
 .sumretry{border:0;background:var(--primary);color:var(--btnfg);font:inherit;font-weight:700;padding:4px 12px;border-radius:999px;cursor:pointer}
+.sumdata{display:flex;flex-direction:column;gap:4px}
+.sumdata h3{margin:10px 0 2px;font-size:15px;color:var(--good)}
+.sumdata ul{margin:0 0 6px;padding-inline-start:20px;display:flex;flex-direction:column;gap:3px;font-size:14px;line-height:1.7}

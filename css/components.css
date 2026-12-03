@@ -66,3 +66,15 @@
   box-shadow: 0 6px 16px rgba(var(--pr), 0.45);
 }
 
+/* المذكرات */
+.notebooks { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.nbcard { background: var(--card); border: 1px solid var(--card-border); border-radius: 16px; padding: 16px 14px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.nbicon { font-size: 13px; font-weight: 800; letter-spacing: 1px; color: var(--btnfg); background: var(--grad); border-radius: 8px; padding: 6px 10px; }
+.nbtitle { font-weight: 800; font-size: 16px; margin: 0; }
+.nbmeta { font-size: 13px; opacity: .75; margin: 0 0 8px; }
+@media (max-width: 420px) { .notebooks { grid-template-columns: 1fr; } }
+
+.btn.green { background: #25d366; color: #06231f; }
+.btn.green:hover { background: #1ebe5d; }
+.nbreq { margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--line); width: 100%; display: flex; flex-direction: column; gap: 8px; align-items: center; }
+.nbphone { font-size: 14px; margin: 0; }

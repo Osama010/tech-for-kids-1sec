@@ -69,6 +69,35 @@ export function episodesHTML() {
   </div>`;
 }
 
+export function notebooksHTML() {
+  return `<div class="group">
+    <div class="group-label">المذكرات</div>
+    <p style="margin-bottom:12px; font-size:14.5px;">مذكرتا المنهج: الملخص الكامل وبنك الأسئلة المحلولة. اطلب نسختك من المهندس مباشرة.</p>
+    <div class="notebooks">
+      <div class="nbcard">
+        <span class="nbicon">PDF</span>
+        <p class="nbtitle">ملخص المنهج</p>
+        <p class="nbmeta">الترم الأول كامل · 55 صفحة</p>
+        <button type="button" class="btn blue small" id="nb-sum-btn">اطلب الملخص</button>
+        <div class="nbreq" id="nb-sum-panel" hidden>
+          <p class="nbphone">تواصل مع المهندس: <b dir="ltr">01556655614</b></p>
+          <a class="btn green small" href="https://wa.me/201556655614?text=%D8%A3%D8%B1%D9%8A%D8%AF+%D9%85%D9%84%D8%AE%D8%B5+%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%AC+%D8%A3%D9%88%D9%84%D9%89+%D8%AB%D8%A7%D9%86%D9%88%D9%8A+-+%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9+%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A" target="_blank" rel="noopener">اطلب على واتساب</a>
+        </div>
+      </div>
+      <div class="nbcard">
+        <span class="nbicon">PDF</span>
+        <p class="nbtitle">بنك الأسئلة المحلولة</p>
+        <p class="nbmeta">أسئلة الدروس بالإجابات · 120 صفحة</p>
+        <button type="button" class="btn red small" id="nb-bank-btn">اطلب بنك الأسئلة</button>
+        <div class="nbreq" id="nb-bank-panel" hidden>
+          <p class="nbphone">تواصل مع المهندس: <b dir="ltr">01556655614</b></p>
+          <a class="btn green small" href="https://wa.me/201556655614?text=%D8%A3%D8%B1%D9%8A%D8%AF+%D8%A8%D9%86%D9%83+%D8%A7%D9%84%D8%A3%D8%B3%D8%A6%D9%84%D8%A9+%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%88%D9%84%D8%A9+%D8%A3%D9%88%D9%84%D9%89+%D8%AB%D8%A7%D9%86%D9%88%D9%8A+-+%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9+%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1+%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A" target="_blank" rel="noopener">اطلب على واتساب</a>
+        </div>
+      </div>
+    </div>
+  </div>`;
+}
+
 export function subCTA() {
   return `<div class="sub">
     <p>اشترك في القناة عشان توصلك كل حلقة جديدة أول ما تنزل</p>

@@ -1,15 +1,21 @@
 // محاكي الامتحان
 import { app, esc, normalizeAr } from "../core/dom.js";
 import { awardExam, lessonBySlug } from "../domain/progress.js";
+import { loadLesson } from "../../data/lessons.js";
 import { renderHome } from "./home.js";
 
 /* ---------- Exam mode (محاكي الوزارة) ---------- */
 let examTimer = null;
 export function stopExamTimer() { if (examTimer) { clearInterval(examTimer); examTimer = null; } }
-export function renderExam(slug) {
-  const l = lessonBySlug(slug);
-  if (!l) return renderHome();
-  if (l.soon) { location.hash = "#/lesson/" + slug; return; }
+export async function renderExam(slug) {
+  const meta = lessonBySlug(slug);
+  if (!meta) return renderHome();
+  if (meta.soon) { location.hash = "#/lesson/" + slug; return; }
+  const h0 = location.hash;
+  app.innerHTML = `<p class="progress" style="padding:60px 20px;text-align:center">جاري تحميل الامتحان...</p>`;
+  const l = await loadLesson(slug);
+  if (location.hash !== h0) return;
+  if (!l || !l.quiz || !l.quiz.length) { location.hash = "#/lesson/" + slug; return; }
   const n = l.quiz.length;
   const totalSec = n * 60; // دقيقة لكل سؤال
   let left = totalSec;

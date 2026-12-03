@@ -6,8 +6,8 @@ export default {
   slug: "3",
   title: "البيانات الشخصية",
   unit: "الوحدة الثانية: القوانين والحقوق في مجتمع المعلومات",
-  video: "https://www.youtube.com/watch?v=7tNE-h_ogTY",
-  photo: "photos/7tNE-h_ogTY.jpg",
+  video: "https://www.youtube.com/watch?v=_YoTjoQp2z8",
+  photo: "photos/_YoTjoQp2z8.jpg",
   photoAlt: "حلقة الدرس التالت: البيانات الشخصية",
   points: [
     "البيانات الشخصية: أي بيان أو معلومة بتخص شخص طبيعي معيّن نقدر نحدده بيها بشكل مباشر أو غير مباشر.",
